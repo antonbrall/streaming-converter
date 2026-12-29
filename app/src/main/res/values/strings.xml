@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Streaming Converter</string>
+    <string name="choose_title">Which streaming services do you use?</string>
+    <string name="continue_button">Continue</string>
+    <string name="ready_title">You\'re all set</string>
+    <string name="allow_title">Allow links</string>
+    <string name="your_services">You listen with: %1$s</string>
+    <string name="allow_steps">Android requires you to allow these yourself. Open settings, tap “Add link” and tick:</string>
+    <string name="allow_other_apps">If an app for %1$s is installed, also turn off “Open supported links” for that app.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="change_services">Change services</string>
+    <string name="no_browser">No web browser found</string>
+    <string name="finding">Finding the song…</string>
+    <string name="choose_app">Open in</string>
+    <string name="failed_title">Couldn\'t open it directly</string>
+    <string name="failed_lookup">The lookup on song.link failed. Check your connection, or report it if it keeps happening.</string>
+    <string name="failed_no_link">song.link gave no link for %1$s.</string>
+    <string name="open_website">Open website</string>
+    <string name="report">Report problem</string>
+    <string name="report_subject">Streaming Converter problem</string>
+    <string name="search_in">Search in %1$s</string>
+    <string name="no_mail_app">No mail app found. Write to %1$s</string>
+    <string name="share_again">Share song.link</string>
+    <string name="find_on_tidal">Find %1$s on TIDAL\'s page</string>
+    <string name="not_music_link">Share a link to a song or album</string>
+</resources>
